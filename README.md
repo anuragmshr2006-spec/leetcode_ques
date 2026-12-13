@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/anuragmshr2006-spec/leetcode_ques/tree/master/0020-valid-parentheses) |
 | [0409-longest-palindrome](https://github.com/anuragmshr2006-spec/leetcode_ques/tree/master/0409-longest-palindrome) |
+| [1844-replace-all-digits-with-characters](https://github.com/anuragmshr2006-spec/leetcode_ques/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anuragmshr2006-spec/leetcode_ques/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
